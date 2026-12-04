@@ -1,0 +1,180 @@
+newmtl 46057779-7a42-4274-aeb8-9cb02c05d5ff
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/fa_18e_block_2_c.jpg
+map_Ks textures/fa_18e_block_2_n_s.jpg
+map_normal textures/fa_18e_block_2_n_n.jpg
+map_ao textures/fa_18e_block_2_n_ao.jpg
+
+newmtl c97a2e62-277e-4dec-a013-3add49535b15
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/martin_baker_sju_17_seat_c.jpg
+map_Ks textures/martin_baker_sju_17_seat_n_s.jpg
+map_normal textures/martin_baker_sju_17_seat_n_n.jpg
+map_ao textures/martin_baker_sju_17_seat_n_ao.jpg
+
+newmtl 82bea0e9-5ccc-46ce-a12a-2a9f93d2abde
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/fa_18e_block_2_interior_c.jpg
+map_Ks textures/fa_18e_block_2_interior_n_s.jpg
+map_normal textures/fa_18e_block_2_interior_n_n.jpg
+map_ao textures/fa_18e_block_2_interior_n_ao.jpg
+
+newmtl 8871744c-270e-4438-9441-3d279dd06c21
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/fa_18_inside_c.jpg
+map_Ks textures/fa_18_inside_n_s.jpg
+map_normal textures/fa_18_inside_n_n.jpg
+map_ao textures/fa_18_inside_n_ao.jpg
+
+newmtl 1c7afd9c-3387-496d-a432-f1e280ba5517
+Kd 0.000 0.000 0.000
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.17
+
+newmtl 13882d11-5d0a-46bc-b82f-b9b02e08ece6
+Kd 0.510 0.000 0.000
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.75
+
+newmtl b449da8f-91db-44aa-a659-d33c304d6841
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/lau_127ea_launcher_c.jpg
+map_Ks textures/lau_127ea_launcher_n_s.jpg
+map_normal textures/lau_127ea_launcher_n_n.jpg
+map_ao textures/lau_127ea_launcher_n_ao.jpg
+
+newmtl 9f2c9a9a-5d9b-428b-9a90-f7a1ad87d3e3
+Kd 0.000 0.282 0.302
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.75
+
+newmtl b279c885-bda4-4611-856c-0b518e7beba2
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/us_agm_65e_c.jpg
+map_Ks textures/us_agm_65_n_s.jpg
+map_normal textures/us_agm_65_n_n.jpg
+map_ao textures/us_agm_65_n_ao.jpg
+
+newmtl 7970ed10-842b-490d-a1b3-44b96f56566e
+Kd 0.247 0.235 0.176
+Ks 0.000 0.000 0.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.5
+
+newmtl 0c6776c9-9e0d-4f8a-8a5f-4748dfe6496d
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/radio_net_c.jpg
+map_Ks textures/radio_net_n_s.jpg
+map_normal textures/radio_net_n_n.jpg
+map_ao textures/radio_net_n_ao.jpg
+map_d textures/radio_net_c_a.png
+
+newmtl 0f02f382-622a-492f-ad69-d7a4d5873144
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/fa_18e_pylon_wing_suu_80_c.jpg
+map_Ks textures/fa_18e_pylon_wing_suu_80_n_s.jpg
+map_normal textures/fa_18e_pylon_wing_suu_80_n_n.jpg
+map_ao textures/fa_18e_pylon_wing_suu_80_n_ao.jpg
+
+newmtl 3f4c33f1-93de-4e3d-95c1-5d2c28916836
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/bru32a_adapter_c.jpg
+map_Ks textures/bru32a_adapter_n_s.jpg
+map_normal textures/bru32a_adapter_n_n.jpg
+map_ao textures/bru32a_adapter_n_ao.jpg
+
+newmtl ef66d615-b7a8-4994-8957-e265f2f266fd
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/lau_117a_launcher_c.jpg
+map_Ks textures/lau_117a_launcher_n_s.jpg
+map_normal textures/lau_117a_launcher_n_n.jpg
+map_ao textures/lau_117a_launcher_n_ao.jpg
+
+newmtl f0630396-a40b-456b-960a-e3cd3c473d4f
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/fa_18e_pylon_wing_suu_79_c.jpg
+map_Ks textures/fa_18e_pylon_wing_suu_79_n_s.jpg
+map_normal textures/fa_18e_pylon_wing_suu_79_n_n.jpg
+map_ao textures/fa_18e_pylon_wing_suu_79_n_ao.jpg
+
+newmtl 8b2032da-1838-4eba-a736-221d832d15a0
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/an_asq_228_pod_c.jpg
+map_Ks textures/an_asq_228_pod_n_s.jpg
+map_normal textures/an_asq_228_pod_n_n.jpg
+map_ao textures/an_asq_228_pod_n_ao.jpg
+
+newmtl 30b46d35-8a7b-4b2a-824a-9a5d9c099ef0
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/an_asq_228_pylon_18e_c.jpg
+map_Ks textures/an_asq_228_pylon_18e_n_s.jpg
+map_normal textures/an_asq_228_pylon_18e_n_n.jpg
+map_ao textures/an_asq_228_pylon_18e_n_ao.jpg
+
+newmtl ddd1fa2b-f801-4794-a519-e997f1d60e06
+Kd 0.165 0.314 0.400
+Ks 0.000 0.000 0.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.7
+
+newmtl a44d7673-9d6e-44f6-84cc-b09531f0c7ee
+Kd 0.000 0.000 0.000
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.7
+
+newmtl 2232a78a-f69b-41aa-b0a3-43edb2a58d26
+Kd 0.694 0.180 0.000
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.75
+

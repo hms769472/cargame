@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2039eeb9d7ca9948918f1300481e4d6, type: 3}
+  m_Name: VehicleCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::VehicleCatalog
+  entries:
+  - displayName: Scania Touring 2026
+    prefab: {fileID: -3244432938277961231, guid: a493be314381ca9468d957a9f249c7df, type: 3}
+    scale: {x: 1, y: 1, z: 1}
+  - displayName: Ford F-150 Raptor
+    prefab: {fileID: 3032136331861988121, guid: 0423fed8a3867aa43a77e58bab3b1c67, type: 3}
+    scale: {x: 1, y: 1, z: 1}
+  - displayName: Toyota Aeroace
+    prefab: {fileID: 8771091787928289351, guid: f4c4bf9ec8027e14ca834ecb2f2f50cf, type: 3}
+    scale: {x: 1, y: 1, z: 1}
+  - displayName: Toyota Hiace 2005
+    prefab: {fileID: 8771091787928289351, guid: 7369e4f225a102747b7018a77215da9e, type: 3}
+    scale: {x: 1, y: 1, z: 1}
+  - displayName: Brisbane Scania Bus
+    prefab: {fileID: 8128668236925612103, guid: 4228d139d17d69a48971fe0948894dd8, type: 3}
+    scale: {x: 1, y: 1, z: 1}
+  - displayName: Sport Car
+    prefab: {fileID: 2922220883736789182, guid: 041e4e3100f07184cacfe35dce34f022, type: 3}
+    scale: {x: 1.2, y: 1.2, z: 1.2}
+  - displayName: Classic Car
+    prefab: {fileID: 3786326439804512758, guid: f4e73d783d681e04ca355f6c8a50af8e, type: 3}
+    scale: {x: 1.2, y: 1.2, z: 1.2}
+  - displayName: Hatchback
+    prefab: {fileID: 793685457875359081, guid: 9c92406c14c380849bca38280c133c64, type: 3}
+    scale: {x: 1.2, y: 1.2, z: 1.2}
+  - displayName: Muscle Car
+    prefab: {fileID: 1718881139866272103, guid: d84787863a48b884e8c303159510c801, type: 3}
+    scale: {x: 1.2, y: 1.2, z: 1.2}
+  - displayName: Police Car
+    prefab: {fileID: 2295116759664368373, guid: 69cdbe0692ba4624b9259fb58689f06d, type: 3}
+    scale: {x: 1.2, y: 1.2, z: 1.2}
+  - displayName: Military Vehicle
+    prefab: {fileID: 3314894990512055167, guid: 24895160902fca14ebd21bad6edc37cf, type: 3}
+    scale: {x: 1.2, y: 1.2, z: 1.2}
+  - displayName: Van
+    prefab: {fileID: 745966575250574594, guid: 789bb11bfacf90443892854edcbb02f4, type: 3}
+    scale: {x: 1.2, y: 1.2, z: 1.2}
+  - displayName: Monster Truck
+    prefab: {fileID: 7199546247579947592, guid: 8c0f502c596c3c746a68e5631858c360, type: 3}
+    scale: {x: 1.2, y: 1.2, z: 1.2}
+  - displayName: Pick Up
+    prefab: {fileID: 3859950695711406603, guid: eb1d6cef4963f9948a2d46b477134dfb, type: 3}
+    scale: {x: 1.2, y: 1.2, z: 1.2}
+  - displayName: City Hatchback
+    prefab: {fileID: 799009567846527552, guid: b5080c350d68a1f0d545aedaaa5f3453, type: 3}
+    scale: {x: 1, y: 1, z: 1}
+  - displayName: City Saloon
+    prefab: {fileID: 1115261532867916048, guid: 30e7da10a040b69bb5263e4dc715b32b, type: 3}
+    scale: {x: 1, y: 1, z: 1}
+  - displayName: City Van
+    prefab: {fileID: 8096980148848598417, guid: 903456b3d0a1cbad5438af2e1f31b1dc, type: 3}
+    scale: {x: 1, y: 1, z: 1}
+  - displayName: City Truck
+    prefab: {fileID: 8007373319127364707, guid: 4e5f07be3c5f49e57d6250a7f946be38, type: 3}
+    scale: {x: 1, y: 1, z: 1}
